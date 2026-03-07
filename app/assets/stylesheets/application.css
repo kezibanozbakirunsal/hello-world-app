@@ -1,4 +1,7 @@
-/*
+.center-text {
+  text-align: center;
+  margin-top: 120px;
+}/*
  * This is a manifest file that'll be compiled into application.css.
  *
  * With Propshaft, assets are served efficiently without preprocessing steps. You can still include
