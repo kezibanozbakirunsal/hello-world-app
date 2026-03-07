@@ -1,24 +1,40 @@
-# README
+# \# Hello World Rails App
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+# 
 
-Things you may want to cover:
+# This is a simple Ruby on Rails web application created as part of a technical task for a Junior Software Developer Apprenticeship.
 
-* Ruby version
+# 
 
-* System dependencies
+# \## Features
 
-* Configuration
+# 
 
-* Database creation
+# \- Displays a simple "Hello World" page
 
-* Database initialization
+# \- Built using Ruby on Rails
 
-* How to run the test suite
+# \- Runs locally on localhost
 
-* Services (job queues, cache servers, search engines, etc.)
+# 
 
-* Deployment instructions
+# \## Tech Stack
 
-* ...
+# 
+
+# \- Ruby 3.4.8
+
+# \- Rails 8.1.2
+
+# \- Puma Web Server
+
+# 
+
+# \## How to Run the App
+
+# 
+
+# 1\. Clone the repository
+
+# 
+
